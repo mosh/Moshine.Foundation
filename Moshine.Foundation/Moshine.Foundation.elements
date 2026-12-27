@@ -40,15 +40,6 @@
     <Architecture>all</Architecture>
     <DefaultObjectModel>Cocoa</DefaultObjectModel>
   </PropertyGroup>
-  <PropertyGroup Condition=" '$(Target)' == 'Island.Darwin.watchOS' ">
-    <Mode>Island</Mode>
-    <SubMode>Darwin</SubMode>
-    <SDK>watchOS</SDK>
-    <GenerateBitcode>True</GenerateBitcode>
-    <Architecture>all</Architecture>
-    <SimulatorArchitecture>all</SimulatorArchitecture>
-    <DefaultObjectModel>Cocoa</DefaultObjectModel>
-  </PropertyGroup>
   <PropertyGroup Condition=" '$(Target)' == 'Island.Linux' ">
     <Mode>Island</Mode>
     <SubMode>Linux</SubMode>
@@ -90,6 +81,14 @@
   <ItemGroup Condition="'$(Target)' == 'Echoes.Core'">
     <NuGetReference Include="NodaTime:[3.1.6]" />
   </ItemGroup>
+  <ItemGroup Condition="'$(Target)' == 'Toffee.iOS'">
+    <Reference Include="SystemConfiguration" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(Target)' == 'Island.Darwin.iOS'">
+    <Reference Include="CoreFoundation" />
+    <Reference Include="SystemConfiguration" />
+  </ItemGroup>
+
   <ItemGroup>
     <Compile Include="EnvironmentExtensions.pas" />
     <Compile Include="WebProxy.pas" />

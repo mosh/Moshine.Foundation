@@ -67,7 +67,7 @@ type
 
     method localWiFiStatusForFlags(&flags:SCNetworkReachabilityFlags):NetworkStatus;
     begin
-
+      var stuff:SystemConfiguration.SCNetworkReachabilityRef;
       var retVal := NetworkStatus.NotReachable;
 
       if(
@@ -145,6 +145,8 @@ type
       context.retain:= nil;
       context.release := nil;
       context.copyDescription := nil;
+
+
 
 
       if(SCNetworkReachabilitySetCallback(reachabilityRef, callback, @context)) then

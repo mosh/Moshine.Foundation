@@ -123,7 +123,7 @@ type
         NSMutableURLRequest(mapped).setValue('application/json') forHTTPHeaderField('Accept');
         NSMutableURLRequest(mapped).setValue( $'{value.Length}' ) forHTTPHeaderField('Content-Length');
 
-        var data := NSString(value).dataUsingEncoding(NSStringEncoding.NSUTF8StringEncoding);
+        var data := NSString(value).dataUsingEncoding(NSStringEncoding.UTF8StringEncoding);
 
         NSMutableURLRequest(mapped).setHTTPBody(data);
 

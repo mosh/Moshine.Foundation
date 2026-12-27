@@ -103,7 +103,7 @@ type
 
               if(String.IsNullOrEmpty(errorReason))then
               begin
-                stringResponse := new NSString withData(data) encoding(NSStringEncoding.NSUTF8StringEncoding);
+                stringResponse := new NSString withData(data) encoding(NSStringEncoding.UTF8StringEncoding);
               end;
             end
             else
@@ -180,7 +180,7 @@ type
 
       if(assigned(jsonBody))then
       begin
-        var stringForData := new NSString withData(jsonBody) encoding(NSStringEncoding.NSUTF8StringEncoding);
+        var stringForData := new NSString withData(jsonBody) encoding(NSStringEncoding.UTF8StringEncoding);
         request.JsonBody := stringForData;
       end;
 
@@ -197,7 +197,7 @@ type
 
       if (not String.IsNullOrEmpty(stringResponse)) then
       begin
-        var data := NSString(stringResponse).dataUsingEncoding(NSStringEncoding.NSUTF8StringEncoding);
+        var data := NSString(stringResponse).dataUsingEncoding(NSStringEncoding.UTF8StringEncoding);
         var jsonError:NSError;
 
         var blockData := NSJSONSerialization.JSONObjectWithData(data) options(NSJSONReadingOptions.NSJSONReadingMutableContainers ) error( var jsonError );
