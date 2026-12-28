@@ -147,8 +147,6 @@ type
       context.copyDescription := nil;
 
 
-
-
       if(SCNetworkReachabilitySetCallback(reachabilityRef, callback, @context)) then
       begin
         if(SCNetworkReachabilityScheduleWithRunLoop(reachabilityRef, CFRunLoopGetMain, kCFRunLoopDefaultMode)) then // DFH CFRunLoopGetCurrent()
