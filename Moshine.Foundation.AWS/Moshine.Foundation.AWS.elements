@@ -32,8 +32,6 @@
       <ProjectFile>..\Moshine.Foundation.Contracts\Moshine.Foundation.Contracts.elements</ProjectFile>
       <Private>True</Private>
     </ProjectReference>
-  </ItemGroup>
-  <ItemGroup>
     <NuGetReference Include="Npgsql:[10.0.4]">
       <Private>True</Private>
     </NuGetReference>
@@ -46,7 +44,7 @@
     <NuGetReference Include="AWSSDK.SecretsManager:[4.0.4.10]">
       <Private>True</Private>
     </NuGetReference>
-    <NuGetReference Include="Microsoft.Extensions.Logging:[11.0.0]">
+    <NuGetReference Include="Microsoft.Extensions.Logging:[11.0.1]">
       <Private>True</Private>
     </NuGetReference>
     <NuGetReference Include="NodaTime:[3.2.2]">
