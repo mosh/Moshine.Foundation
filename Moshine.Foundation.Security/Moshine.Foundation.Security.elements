@@ -27,7 +27,7 @@
     <CreateNuGetPackage>True</CreateNuGetPackage>
   </PropertyGroup>
   <ItemGroup>
-    <NuGetReference Include="Microsoft.Extensions.Logging:[10.0.1]" />
+    <NuGetReference Include="Microsoft.Extensions.Logging:[11.0.1]" />
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Properties\AssemblyInfo.pas" />

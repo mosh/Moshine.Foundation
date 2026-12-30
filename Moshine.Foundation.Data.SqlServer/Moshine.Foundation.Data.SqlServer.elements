@@ -33,7 +33,7 @@
       <ProjectFile>..\Moshine.Foundation.Contracts\Moshine.Foundation.Contracts.elements</ProjectFile>
       <Private>True</Private>
     </ProjectReference>
-    <NuGetReference Include="Microsoft.Data.SqlClient:[5.1.2]" />
+    <NuGetReference Include="Microsoft.Data.SqlClient:[5.2.2]" />
     <NuGetReference Include="Npgsql:[10.0.1]">
       <Private>True</Private>
     </NuGetReference>
