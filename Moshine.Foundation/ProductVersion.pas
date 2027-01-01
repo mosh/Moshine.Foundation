@@ -7,9 +7,9 @@ uses
   System.Runtime.InteropServices,
   System.Reflection;
 
-[assembly: AssemblyVersion('5.0.16')]
-[assembly: AssemblyFileVersion('5.0.16')]
-[assembly: AssemblyCopyright('Copyright © 2026')]
+[assembly: AssemblyVersion('5.0.17')]
+[assembly: AssemblyFileVersion('5.0.17')]
+[assembly: AssemblyCopyright('Copyright © 2027')]
 [assembly: AssemblyCompany('Moshine')]
 [assembly: AssemblyProduct('Moshine Foundation')]
 
